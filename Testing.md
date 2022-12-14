@@ -18,3 +18,8 @@ Reflectcords tests can also be used on other backend implementations, such as Fo
 If possible, you should run the test suite with Reflectcord configured to use a self-hosted Revolt instance.
 
 This is to avoid causing unnecessary stress on an actual production instance. It's *probably* fine if you don't, but more preferable if you do.
+
+# Other test suites
+Discord.js test suite - Good for testing bot APIs
+
+Discord.NET / Discord dotnet tests - A large set of tests used for testing Discord.NET
