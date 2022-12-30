@@ -10,5 +10,5 @@ Works, OK, Runs, and Broken
 | --- | --- | --- |
 | Abaddon | Runs | Connects, but fails to decode gateway heartbeat payloads |
 | GTKCord4 | Broken | Crashes on gateway connect |
-| Official Discord Client | OK | Multiple features (mainly related to server and account management) are unimplemented. Using ETF encoding can sometimes crash the client. Otherwise, its fine. |
-| Discord.js | OK | Permissions are broken |
+| Official Discord Client | OK | Account and server management can be "iffy" |
+| Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
