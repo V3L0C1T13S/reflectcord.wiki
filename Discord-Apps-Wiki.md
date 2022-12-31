@@ -12,3 +12,4 @@ Works, OK, Runs, and Broken
 | GTKCord4 | Broken | Crashes on gateway connect |
 | Official Discord Client | OK | Account and server management can be "iffy" |
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
+| Esmbot | Works | Sends an error every time you send a message, but you can safely suppress it without consequences. |
