@@ -12,6 +12,7 @@ Works, OK, Runs, and Broken
 | GTKCord4 | Broken | Crashes on gateway connect |
 | Official Discord Client | OK | Account and server management can be "iffy" |
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
-| esmBot | OK | Sends an error every time you send a message, but you can safely suppress it without consequences. |
+| esmBot | OK | Most major features (ex. image processing) work - Music commands cause segmentation fault |
 | Hummus (Discord 2016) | OK | Using unsupported locales locks up the client, replies show up as blank, and embeds work only half the time. |
-| Discord.py | Broken | Crashes when trying to send API requests - See https://github.com/expressjs/express/issues/3490 |
+| Discord.py | Broken | Refuses to connect to gateway |
+| Oceanic.js | Works | Almost everything works as of 0ebb0e03f9a326a26c325e508e67f43951bddb02 |
