@@ -14,5 +14,6 @@ Works, OK, Runs, and Broken
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
 | esmBot | OK | Most major features (ex. image processing) work - Music commands cause segmentation fault |
 | Hummus (Discord 2016) | OK | Using unsupported locales locks up the client, replies show up as blank, and embeds work only half the time. |
-| Discord.py | Works | Everything works as of ef51c8c8e40cb86f4d570eadb0ad70687885710f |
+| Discord.py | OK | Most stuff works as of ef51c8c8e40cb86f4d570eadb0ad70687885710f - Replies appear to cause an error in fromSnowflake |
 | Oceanic.js | Works | Almost everything works as of 0ebb0e03f9a326a26c325e508e67f43951bddb02 |
+| Pycord | OK | Same as discord.py
