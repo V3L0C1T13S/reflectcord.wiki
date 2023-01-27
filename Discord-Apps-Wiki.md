@@ -17,3 +17,4 @@ Works, OK, Runs, and Broken
 | Discord.py | OK | Most stuff works as of ef51c8c8e40cb86f4d570eadb0ad70687885710f - Replies appear to cause an error in fromSnowflake. [Details](https://github.com/V3L0C1T13S/reflectcord/issues/141) |
 | Oceanic.js | Works | Almost everything works as of 0ebb0e03f9a326a26c325e508e67f43951bddb02 |
 | Pycord | OK | Same as discord.py
+| Opencord | Runs | Just barely runs, and crashes due to Opencord expecting old DTOs. |
