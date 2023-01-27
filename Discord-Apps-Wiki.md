@@ -18,3 +18,4 @@ Works, OK, Runs, and Broken
 | Oceanic.js | Works | Almost everything works as of 0ebb0e03f9a326a26c325e508e67f43951bddb02 |
 | Pycord | OK | Same as discord.py
 | Opencord | Runs | Just barely runs, and crashes due to Opencord expecting old DTOs. |
+| Discord mobile (Kotlin) | Broken | Nullptr exception on connect |
