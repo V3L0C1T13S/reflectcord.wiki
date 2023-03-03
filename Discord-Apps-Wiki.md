@@ -19,3 +19,4 @@ Works, OK, Runs, and Broken
 | Pycord | OK | Same as discord.py
 | Opencord | Runs | Just barely runs, and crashes due to Opencord expecting old DTOs. |
 | Discord mobile (Kotlin) | Broken | Nullptr exception on connect |
+| Revolt Subsystem for Discord | Works | Works as expected. Don't see a reason you'd need to use it since it would just be Revolt (RSD)->Discord (Refcord)->Revolt. |
