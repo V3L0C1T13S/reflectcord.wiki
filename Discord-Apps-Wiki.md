@@ -9,7 +9,7 @@ Works, OK, Runs, and Broken
 | App | Status | Notes |
 | --- | --- | --- |
 | Abaddon | Runs | Maintains connection but fails to decode most dispatch events with a JSON out of range error |
-| GTKCord4 | Runs | Cannot parse READY - `error warning: gateway: background gateway error: cannot unmarshal JSON data from gateway: strconv.ParseUint: parsing "": invalid syntax` |
+| GTKCord4 | OK | Server icons are missing, but otherwise usable as of 09e066b24572149a637eb7ff3a9c8f7fa6d08fa5 |
 | Official Discord Client | OK | Account and server management can be "iffy" |
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
 | esmBot | OK | Everything except music works. Sometimes errors out because of unimplemented message component types. |
