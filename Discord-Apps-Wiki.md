@@ -9,7 +9,7 @@ Works, OK, Runs, and Broken
 | App | Status | Notes |
 | --- | --- | --- |
 | Abaddon | Runs | Maintains connection but fails to decode most dispatch events with a JSON out of range error |
-| GTKCord4 | OK | Server icons are missing, but otherwise usable as of 09e066b24572149a637eb7ff3a9c8f7fa6d08fa5 |
+| GTKCord4 | OK | Mostly usable, images sometimes cause a crash. Icons fixed as of 9a9e664b2028df0798a76fd0664f93f848500eb3 |
 | Official Discord Client | OK | Account and server management can be "iffy" |
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
 | esmBot | OK | Everything except music works. Sometimes errors out because of unimplemented message component types. |
@@ -17,7 +17,7 @@ Works, OK, Runs, and Broken
 | Discord.py | OK | Most stuff works as of ef51c8c8e40cb86f4d570eadb0ad70687885710f - Replies appear to cause an error in fromSnowflake. [Details](https://github.com/V3L0C1T13S/reflectcord/issues/141) |
 | Oceanic.js | Works | Almost everything works as of 0ebb0e03f9a326a26c325e508e67f43951bddb02 |
 | Pycord | OK | Same as discord.py
-| Opencord | Runs | Just barely runs, and crashes due to Opencord expecting old DTOs. |
+| Opencord | OK | Works the same as Discord. Read states appear to be bugged |
 | Discord mobile (Kotlin) | Broken | Nullptr exception on connect |
 | Revolt Subsystem for Discord | Works | Works as expected. Don't see a reason you'd need to use it since it would just be Revolt (RSD)->Discord (Refcord)->Revolt. |
 | Ripcord | OK | Images and videos don't work. Other than that, flawless experience. |
