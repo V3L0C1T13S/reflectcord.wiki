@@ -8,7 +8,7 @@ Works, OK, Runs, and Broken
 
 | App | Status | Notes |
 | --- | --- | --- |
-| Abaddon | Runs | Maintains connection but fails to decode most dispatch events with a JSON out of range error |
+| Abaddon | Works | Seems to be fully functional as of a4e1a745ba56829d310c89a8b5381e0f07890aa5 |
 | GTKCord4 | OK | Mostly usable, images sometimes cause a crash. Icons fixed as of 9a9e664b2028df0798a76fd0664f93f848500eb3 |
 | Official Discord Client | OK | Account and server management can be "iffy" |
 | Discord.js | Works | Most major features work as of commit 31eebdeea8b07da77976e05044fd8cd46d735d33Z |
